@@ -14,4 +14,4 @@ I turn legacy enterprise systems into cloud-native, AI-enabled platforms. I have
 
 **Stack:** Java · Spring Boot · Microservices · Microsoft Azure · AKS · Kubernetes · Terraform · Apache NiFi · Kafka · HashiCorp Vault · Python · LLMs · AI agents
 
-**Find me:** [santhoshkumar.me](https://santhoshkumar.me) · [LinkedIn](https://www.linkedin.com/in/santoo/)
+**Find me:** [santhoshkumar.me](https://santhoshkumar.me) · [LinkedIn](https://www.linkedin.com/in/santhoshkumarsivaji/)
